@@ -1,0 +1,90 @@
+Practical 2:To study Steganography and its demonstration using DOS command.
+in cmd
+
+1st method
+echo Hello Napster, Meeting at 5:00 pm.>>image.jpg
+findstr /C:"Hello Napster, Meeting at 5:00 pm." image.jpg
+
+2nd method
+copy /b cover. jpg + secret. zip StegCombine. jpg 
+image.jpg
+file.zip
+
+
+
+Practical 3:Basic Kali Linux Commands
+who
+whoami
+uname -a
+touch abc.txt
+ls
+time ls
+date
+cal
+echo "this is file">exe.txt
+cat exe.txt
+history -5
+free -h
+sudo whoami
+apt-get --version
+sudo apt-get update
+sudo apt-get check
+pwd
+mkdir DemoDir
+mkdir EmptyDir
+rmdir EmptyDir
+touch delete_me.txt
+rm delete_me.txt
+ls
+cd demodir
+pwd
+cd
+printf "First line\nSecond line\nThird line\n" > original.txt
+tac original.txt
+
+
+
+
+
+Practical 4:To study Metadata and demonstration of image Analysis using ExifTool in Kali Linux.
+sudo apt install exiftool
+exiftool -ver
+ls ~/Downloads
+cd ~/Downloads
+exiftool Image.heic
+exiftool -Make -Model Image.heic
+exiftool -GPS* Image.heic
+exiftool -DateTimeOriginal Image.heic
+exiftool Image.heic > metadata.txt
+cat metadata.txt
+cp Image.heic Image_copy.heic
+exiftool -Artist="Student" -Copyright="2026" Image_copy.heic
+exiftool -Artist -Copyright Image_copy.heic
+exiftool -all= Image_copy.heic
+exiftool Image_copy.heic
+exiftool -list | head -25
+
+
+
+Practical 5:To study Steghide Tool and its demonstration in Kali Linux.
+sudo apt install steghide -y
+steghide --version
+mkdir -p ~/SteghidePractical
+echo "This is a secret message for Cryptography Practical 4." > Secret.txt
+cat Secret.txt
+find ~/Downloads -maxdepth 1 -type f \( -iname " *. jpg" -o -iname " *. jpeg" \)
+cp /home/kali/Downloads/600-kb.jpg Su57. jpeg
+ls -lh
+steghide embed -cf Su57. jpeg -ef Secret.txt
+steghide info Su57.jpeg
+steghide extract -sf Su57.jpeg
+cat Secret.txt
+steghide -- encinfo
+
+
+
+Practical 6:To Demonstrate Email Header Analyzer Tool.
+open mha.azurewebsites.net
+
+
+
